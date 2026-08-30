@@ -81,6 +81,19 @@ Therefore, after the transaction:
 
 If more expenses are added, Campus QuickSplit automatically combines them to calculate the updated net balance of every participant.
 
+## App Screenshots
+
+### Dashboard
+
+![Dashboard](screenshots/dashboard.png)
+
+### Add Expense
+
+![Add Expense](screenshots/add_expense.png)
+
+### Activity
+
+![Activity](screenshots/activity.png)
 ## Tech Stack
 
 - Kotlin
